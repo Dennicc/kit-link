@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kit Link — Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div><div class="cursor-glow" id="cursorGlow"></div>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a href="index.html" class="brand"><span class="brand-mark"></span><span class="brand-text">CULINA</span></a>
+      <nav class="nav-links"><a href="index.html">Home</a><a href="experience.html">Experience</a><a href="engineering.html">Engineering</a><a href="configure.html">Configure</a><a href="specs.html">Tech Specs</a></nav>
+      <a class="nav-cta" href="configure.html">Preconfigure</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu"><a href="index.html">Home</a><a href="experience.html">Experience</a><a href="engineering.html">Engineering</a><a href="configure.html">Configure</a><a href="specs.html">Tech Specs</a></div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Internal architecture</span>
+          <h1>Built like a platform, not a gadget.</h1>
+          <p class="lead">Kit Link combines protected display hardware, load-cell measurement, voice capture, audio output, and a central compute unit inside a premium countertop assembly.</p>
+        </div>
+        <div class="mock-photo reveal"><img src="assets/tech.png" alt="Technical system visualization"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container tech-grid">
+        <div class="tech-diagram reveal">
+          <div class="tech-node center">Smart Core</div>
+          <div class="tech-node top">Display Module</div>
+          <div class="tech-node left">Load Sensors</div>
+          <div class="tech-node right">Mic + Speaker Array</div>
+          <div class="tech-node bottom-left">Connectivity</div>
+          <div class="tech-node bottom-right">Power + Thermal</div>
+        </div>
+        <article class="tech-note reveal card">
+          <span class="label">System overview</span>
+          <h3>Functional modules</h3>
+          <ul class="inline-list">
+            <li>Sealed touch display zone for recipe UI and control panels</li>
+            <li>Distributed load sensors for direct ingredient measurement</li>
+            <li>Microphone array for voice navigation in noisy environments</li>
+            <li>Down-firing speakers for guided prompts and media output</li>
+            <li>Wireless connectivity for updates, accounts, and cloud recipes</li>
+            <li>Embedded processor for local control and low-latency feedback</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="eyebrow">Engineering goals</span><h2>Technical priorities for the first real prototype.</h2></div><p>The concept must balance premium design with reliability. The hardest parts are calibration, durability, moisture protection, and maintaining strong voice performance near appliances.</p></div>
+        <div class="grid-3">
+          <article class="card reveal"><h3>Surface durability</h3><p>Protect sensors and electronics from heat, liquids, impacts, and constant cleaning.</p></article>
+          <article class="card reveal"><h3>Measurement precision</h3><p>Keep weight accuracy stable across different ingredient placements and container types.</p></article>
+          <article class="card reveal"><h3>Thermal and acoustic design</h3><p>Control heat from internal electronics while keeping microphones and speakers clear.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container timeline reveal">
+        <div class="timeline-item"><strong>Phase 1</strong><div><h3>Bench prototype</h3><p>Validate display module, sensor calibration, and voice stack in a lab build.</p></div></div>
+        <div class="timeline-item"><strong>Phase 2</strong><div><h3>Kitchen pilot unit</h3><p>Integrate materials, power routing, and audio components into a countertop mockup.</p></div></div>
+        <div class="timeline-item"><strong>Phase 3</strong><div><h3>User testing</h3><p>Measure recipe flow, voice command success rate, and cleaning durability.</p></div></div>
+        <div class="timeline-item"><strong>Phase 4</strong><div><h3>Pre-production revision</h3><p>Finalize mechanical layout, premium finish options, and manufacturing targets.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div>Kit Link engineering page</div><div><a href="specs.html">Tech Specs</a> · <a href="configure.html">Configure</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

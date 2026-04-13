@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kit Link — Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div><div class="cursor-glow" id="cursorGlow"></div>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a href="index.html" class="brand"><span class="brand-mark"></span><span class="brand-text">CULINA</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a><a href="experience.html">Experience</a><a href="engineering.html">Engineering</a><a href="configure.html">Configure</a><a href="specs.html">Tech Specs</a>
+      </nav>
+      <a class="nav-cta" href="configure.html">Preconfigure</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu"><a href="index.html">Home</a><a href="experience.html">Experience</a><a href="engineering.html">Engineering</a><a href="configure.html">Configure</a><a href="specs.html">Tech Specs</a></div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Everyday use</span>
+          <h1>The cooking flow, redesigned.</h1>
+          <p class="lead">Kit Link turns preparation, measurement, timing, and recipe guidance into one continuous experience. No device switching. No clutter. No broken rhythm.</p>
+          <div class="mini-stats"><article><span>Recipe guidance</span><strong>Step-by-step UI</strong></article><article><span>Hands-free control</span><strong>Voice commands</strong></article><article><span>Kitchen audio</span><strong>Integrated speakers</strong></article></div>
+        </div>
+        <div class="mock-photo reveal"><img src="assets/hero.png" alt="Kitchen experience visualization"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="eyebrow">Core interactions</span><h2>Built to support the full cooking session.</h2></div><p>Each part of the interface is designed around kitchen logic: glanceable information, big touch zones, quick timers, and zero dependence on a second device.</p></div>
+        <div class="grid-4">
+          <article class="card reveal"><div class="icon-box">1</div><h3>Select a recipe</h3><p>Browse recipes, saved favorites, and quick meal modes on the built-in screen.</p></article>
+          <article class="card reveal"><div class="icon-box">2</div><h3>Weigh in place</h3><p>Add ingredients directly on the surface and see weight in real time.</p></article>
+          <article class="card reveal"><div class="icon-box">3</div><h3>Cook with voice</h3><p>Say “next step”, “repeat”, or “set a timer for 8 minutes”.</p></article>
+          <article class="card reveal"><div class="icon-box">4</div><h3>Finish with guidance</h3><p>Manage multiple timers and receive prompts at the right moment.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container story-grid">
+        <article class="feature-card reveal"><h3>Guided recipes</h3><p>Large text, visual steps, portions, ingredient conversions, and timing suggestions stay visible throughout the whole process.</p></article>
+        <article class="feature-card reveal"><h3>Clean interaction model</h3><p>Core actions are reachable in one tap or one command, so users keep attention on the food instead of the interface.</p></article>
+        <article class="feature-card reveal"><h3>Shared kitchen mode</h3><p>Two people can follow the same recipe flow while timers and measurements stay centralized on the surface.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container compare-table reveal table-card">
+        <h3>Why it feels different from a normal setup</h3>
+        <table>
+          <thead><tr><th>Task</th><th>Standard kitchen</th><th>Kit Link</th></tr></thead>
+          <tbody>
+            <tr><td>Read recipe</td><td>Phone or tablet</td><td>Built-in protected display</td></tr>
+            <tr><td>Weigh ingredients</td><td>Separate scale</td><td>Surface-integrated sensors</td></tr>
+            <tr><td>Set timers</td><td>Phone, oven, speaker</td><td>Central multi-timer panel</td></tr>
+            <tr><td>Hands-free control</td><td>Not reliable</td><td>Always available microphones</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div>Kit Link experience page</div><div><a href="configure.html">Configure</a> · <a href="engineering.html">Engineering</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kit link — Configure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div><div class="cursor-glow" id="cursorGlow"></div>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a href="index.html" class="brand"><span class="brand-mark"></span><span class="brand-text">CULINA</span></a>
+      <nav class="nav-links"><a href="index.html">Home</a><a href="experience.html">Experience</a><a href="engineering.html">Engineering</a><a href="configure.html">Configure</a><a href="specs.html">Tech Specs</a></nav>
+      <a class="nav-cta" href="configure.html">Preconfigure</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu"><a href="index.html">Home</a><a href="experience.html">Experience</a><a href="engineering.html">Engineering</a><a href="configure.html">Configure</a><a href="specs.html">Tech Specs</a></div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Configurator</span>
+          <h1>Build the kitchen surface around your space.</h1>
+          <p class="lead">Choose finish, size, smart package, and service plan. The estimate updates instantly like a real premium product configurator.</p>
+        </div>
+        <div class="mini-stats reveal"><article><span>Base price</span><strong>€6,490</strong></article><article><span>Three finishes</span><strong>Glass, stone, ceramic</strong></article><article><span>Three sizes</span><strong>Countertop to island</strong></article></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container config-grid" data-configurator>
+        <article class="config-panel reveal">
+          <div class="option-group">
+            <div>
+              <span class="label">Finish</span>
+              <div class="option-row">
+                <div class="option-card active" data-option data-group="finish" data-value="glass" data-group="finish"><strong>Satin Glass</strong><span class="muted small">Included</span></div>
+                <div class="option-card" data-option data-group="finish" data-value="stone"><strong>Composite Stone</strong><span class="muted small">+ €900</span></div>
+                <div class="option-card" data-option data-group="finish" data-value="ceramic"><strong>Ceramic Matte</strong><span class="muted small">+ €1,400</span></div>
+              </div>
+            </div>
+            <div>
+              <span class="label">Size</span>
+              <div class="option-row">
+                <div class="option-card active" data-option data-group="size" data-value="120"><strong>120 cm</strong><span class="muted small">Included</span></div>
+                <div class="option-card" data-option data-group="size" data-value="160"><strong>160 cm</strong><span class="muted small">+ €1,200</span></div>
+                <div class="option-card" data-option data-group="size" data-value="island"><strong>Island Edition</strong><span class="muted small">+ €2,600</span></div>
+              </div>
+            </div>
+            <div>
+              <span class="label">Smart package</span>
+              <div class="option-row">
+                <div class="option-card active" data-option data-group="package" data-value="core"><strong>Core Suite</strong><span class="muted small">Included</span></div>
+                <div class="option-card" data-option data-group="package" data-value="plus"><strong>Plus Suite</strong><span class="muted small">+ €1,700</span></div>
+                <div class="option-card" data-option data-group="package" data-value="pro"><strong>Pro Suite</strong><span class="muted small">+ €3,400</span></div>
+              </div>
+            </div>
+            <div>
+              <span class="label">Support</span>
+              <div class="option-row">
+                <div class="option-card active" data-option data-group="support" data-value="standard"><strong>Standard Care</strong><span class="muted small">Included</span></div>
+                <div class="option-card" data-option data-group="support" data-value="premium"><strong>Premium Care</strong><span class="muted small">+ €490</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <aside class="summary-card reveal">
+          <span class="label">Estimated total</span>
+          <div class="price-total" data-price-total>€6,490</div>
+          <p class="muted">This estimate is based on the selected finish, size, smart package, and service plan.</p>
+          <div class="summary-list" data-summary></div>
+          <div class="page-links">
+            <a class="btn btn-primary" href="specs.html">Check full specs</a>
+            <a class="btn btn-secondary" href="engineering.html">See engineering</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container pricing-grid">
+        <article class="price-card reveal"><span class="badge">Core Suite</span><h3>Essential smart cooking</h3><div class="price-line"><span>Display + guided recipes</span><strong>Included</strong></div><div class="price-line"><span>Integrated weighing</span><strong>Included</strong></div><div class="price-line"><span>Dual microphones</span><strong>Included</strong></div></article>
+        <article class="price-card reveal"><span class="badge">Pro Suite</span><h3>Expanded premium package</h3><div class="price-line"><span>Nutrition tracking</span><strong>Advanced</strong></div><div class="price-line"><span>Enhanced audio</span><strong>Premium</strong></div><div class="price-line"><span>More sensors</span><strong>Expanded zone</strong></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div>Kit link configurator</div><div><a href="index.html">Home</a> · <a href="specs.html">Specs</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
